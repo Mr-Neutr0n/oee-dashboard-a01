@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OEE Dashboard"
+abstract: "A real-time OEE analytics dashboard tracking availability, performance and quality across machines."
+type: software
+authors:
+  - family-names: "Banerjee"
+    given-names: "Swagata"
+repository-code: "https://github.com/gitswagata1/oee-dashboard-a01"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-16"
+keywords:
+  - oee
+  - manufacturing
+  - dashboard
+  - plotly
